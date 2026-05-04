@@ -1,0 +1,39 @@
+KwalityKiosk
+
+RAG –
+
+Document (Resume) → Vector → Vector Database
+
+Cosine function (Big Data)
+
+→ cosine database
+→ vector / similarity score
+
+Vector should connect with model created for data reliability,
+which will be same for AI reliability.
+
+Reliability goal
+
+Fundamentals sound
+Communication Skills
+→ Domain expertise
+
+Domain for Project
+Banking (BFSI) (Netflix architecture?)
+→ What happens in Banking?
+Brokerage
+→ What happens in Brokerage?
+
+Read AI Agent? // Build AI AGENT? (Replit, Anti-[unclear])
+
+KwalityKiosk → Define problem solving
+
+What is evals?
+What iselastic? / posture? (unclear handwriting)
+Fetch & / Query data
+
+A few places are ambiguous because of handwriting (especially:
+
+“Netflix architecture?”
+“Anti-[unclear]”
+“iselastic? posture?”)
